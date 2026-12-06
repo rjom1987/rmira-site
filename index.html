@@ -3,9 +3,9 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>RMIRA Advocacia — Crédito estruturado, FIDC e mercado de capitais</title>
+  <title>RMIRA Advocacia — Advocacia patrimonial para empresas, famílias e pessoas</title>
   <!-- build: petroleo-v1 -->
-  <meta name="description" content="Boutique de mercado de capitais em São Paulo: estruturação de FIDC e operações de crédito, recuperação de carteiras e eficiência tributária no ciclo do ativo.">
+  <meta name="description" content="Advocacia patrimonial em São Paulo para empresas, famílias e pessoas: patrimônio, investimentos e sucessão, no consultivo e no contencioso.">
   <meta name="google-site-verification" content="pDDM5kGjdh9ox55i2ylZZV7Se4MC9SE-n4VTX5BCpPM" />
   <link rel="canonical" href="https://rmira.com.br/">
   <link rel="icon" type="image/png" href="favicon.png?v=26082">
@@ -14,14 +14,14 @@
   <meta property="og:site_name" content="RMIRA Advocacia">
   <meta property="og:locale" content="pt_BR">
   <meta property="og:url" content="https://rmira.com.br/">
-  <meta property="og:title" content="RMIRA Advocacia — Crédito estruturado, FIDC e mercado de capitais">
-  <meta property="og:description" content="Boutique de mercado de capitais em São Paulo: estruturação de FIDC e operações de crédito, recuperação de carteiras e eficiência tributária no ciclo do ativo.">
-  <meta property="og:image" content="https://rmira.com.br/og.png?v=26082">
+  <meta property="og:title" content="RMIRA Advocacia — Advocacia patrimonial para empresas, famílias e pessoas">
+  <meta property="og:description" content="Advocacia patrimonial em São Paulo para empresas, famílias e pessoas: patrimônio, investimentos e sucessão, no consultivo e no contencioso.">
+  <meta property="og:image" content="https://rmira.com.br/og.png?v=26120">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
   <meta name="twitter:card" content="summary_large_image">
   <script type="application/ld+json">
-  {"@context":"https://schema.org","@type":"LegalService","name":"RMIRA Advocacia","url":"https://rmira.com.br","email":"contato@rmira.com.br","image":"https://rmira.com.br/og.png","address":{"@type":"PostalAddress","streetAddress":"Av. Paulista, 1.106, Sala 01","addressLocality":"São Paulo","addressRegion":"SP","addressCountry":"BR"},"founder":{"@type":"Person","name":"Rennan Mira","jobTitle":"Advogado","knowsAbout":["Mercado de capitais","Crédito estruturado","FIDC","Recuperação de ativos"],"sameAs":["https://www.linkedin.com/in/rennanmira/"]},"knowsAbout":["Mercado de capitais","Crédito estruturado","FIDC","Securitização","Recuperação de ativos"],"areaServed":"BR"}
+  {"@context": "https://schema.org", "@type": "LegalService", "name": "RMIRA Advocacia", "url": "https://rmira.com.br", "email": "contato@rmira.com.br", "image": "https://rmira.com.br/og.png", "address": {"@type": "PostalAddress", "streetAddress": "Av. Paulista, 1.106, Sala 01", "addressLocality": "São Paulo", "addressRegion": "SP", "addressCountry": "BR"}, "founder": {"@type": "Person", "name": "Rennan Mira", "jobTitle": "Advogado", "knowsAbout": ["Direito patrimonial", "Direito societário", "Direito tributário", "Contratos empresariais", "Direito bancário", "Recuperação de créditos", "Planejamento patrimonial e sucessório", "Direito de família e sucessões", "Direito imobiliário", "Mercado de capitais"], "sameAs": ["https://www.linkedin.com/in/rennanmira/"]}, "knowsAbout": ["Direito patrimonial", "Direito societário", "Direito tributário", "Contratos empresariais", "Direito bancário", "Recuperação de créditos", "Planejamento patrimonial e sucessório", "Direito de família e sucessões", "Direito imobiliário", "Mercado de capitais"], "areaServed": "BR"}
   </script>
   <link rel="preload" href="/fonts/fraunces-normal-latin.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="/fonts/inter-normal-latin.woff2" as="font" type="font/woff2" crossorigin>
@@ -472,10 +472,10 @@
        Nenhuma cor fora dos tokens. Nenhuma alteração de copy ou ordem.
        ══════════════════════════════════════════════════════════════════ */
 
-    #posicionamento, #atuacao, #para-quem, #quem-assina, #contato {
+    #posicionamento, #atuacao, #como-atua, #quem-assina, #contato {
       position: relative; overflow: hidden;   /* contém a sangria das figuras */
     }
-    #posicionamento > *, #atuacao > *, #para-quem > *, #quem-assina > *, #contato > * {
+    #posicionamento > *, #atuacao > *, #como-atua > *, #quem-assina > *, #contato > * {
       position: relative; z-index: 1;
     }
     .tg-bg::before, .tg-bg::after {
@@ -494,7 +494,7 @@
       mask-image: linear-gradient(105deg, transparent 0%, rgba(0,0,0,0.55) 42%, #000 100%);
       -webkit-mask-image: linear-gradient(105deg, transparent 0%, rgba(0,0,0,0.55) 42%, #000 100%);
     }
-    #para-quem::before, #quem-assina::before {
+    #como-atua::before, #quem-assina::before {
       content: ''; position: absolute; top: 0; right: 0; bottom: 0; left: 0;
       z-index: 0; pointer-events: none;
       background-image:
@@ -505,7 +505,7 @@
     }
 
     /* ── figura de fundo, uma por seção, sempre sangrando pela borda ── */
-    #posicionamento::after, #atuacao::after, #para-quem::after,
+    #posicionamento::after, #atuacao::after, #como-atua::after,
     #quem-assina::after, #contato::after {
       content: ''; position: absolute; z-index: 0; pointer-events: none;
       background-repeat: no-repeat; background-size: contain;
@@ -532,7 +532,7 @@
 
     /* Para quem — registro blueprint: só traço, dourado, tracejado,
        o mesmo vocabulário da construção que aparece na animação do hero. */
-    #para-quem::after {
+    #como-atua::after {
       top: -6%; right: -10%; width: 560px; height: 560px;
       background-image: url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%208%208%22%3E%3Cg%20fill%3D%22none%22%20stroke%3D%22%23b89150%22%20stroke-width%3D%220.046%22%20stroke-linejoin%3D%22round%22%20stroke-dasharray%3D%220.26%200.18%22%3E%3Cpolygon%20points%3D%220%2C0%208%2C0%204%2C4%22%2F%3E%3Cpolygon%20points%3D%220%2C0%204%2C4%200%2C8%22%2F%3E%3Cpolygon%20points%3D%228%2C0%208%2C4%206%2C2%22%2F%3E%3Cpolygon%20points%3D%226%2C2%208%2C4%206%2C6%204%2C4%22%2F%3E%3Cpolygon%20points%3D%228%2C4%208%2C8%204%2C8%22%2F%3E%3Cpolygon%20points%3D%222%2C6%204%2C4%206%2C6%22%2F%3E%3Cpolygon%20points%3D%220%2C8%202%2C6%206%2C6%204%2C8%22%2F%3E%3Crect%20x%3D%220%22%20y%3D%220%22%20width%3D%228%22%20height%3D%228%22%2F%3E%3C%2Fg%3E%3C%2Fsvg%3E"); opacity: 0.46;
       mask-image: linear-gradient(to left, #000 26%, transparent 94%);
@@ -558,14 +558,67 @@
     }
 
     @media (max-width: 900px) {
-      #posicionamento::after, #atuacao::after, #para-quem::after,
+      #posicionamento::after, #atuacao::after, #como-atua::after,
       #quem-assina::after, #contato::after { width: 280px; height: 280px; opacity: 0.20; }
     }
     @media (prefers-reduced-motion: reduce) {
-      #posicionamento::after, #atuacao::after, #para-quem::after,
+      #posicionamento::after, #atuacao::after, #como-atua::after,
       #quem-assina::after, #contato::after { transform: none; }
     }
 
+
+    /* ════════ v3 · clube ════════
+       Alternância forte: petróleo / marfim / petróleo / marfim / petróleo.
+       Marfim quente no lugar do branco-galeria; latão nos fios; ciano só na peça-chave. */
+    :root { --bg: #f4f0e8; --surface: #fbf9f4; }
+    body { background: var(--bg); }
+
+    /* Faixa de publicações dentro da primeira tela (escura) */
+    .pubs { position: relative; z-index: 2; max-width: 1280px; margin: 0 auto; padding: 1.6rem 2.5rem 2.6rem;
+      display: flex; flex-wrap: wrap; align-items: baseline; gap: 0.6rem 2.25rem;
+      border-top: 1px solid rgba(184,145,80,0.35); }
+    .pubs-label { font-size: 0.8rem; color: #9fb3c5; }
+    .pubs-list { display: flex; flex-wrap: wrap; gap: 0.4rem 2.25rem; list-style: none; }
+    .pubs-list li { font-family: var(--serif); font-size: 1.2rem; color: #f4f0e8; }
+
+    /* Atuação em marfim, colunas como cartões */
+    .frentes { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1.5rem; margin-top: 2.75rem; }
+    .frente { background: var(--surface); border: 1px solid var(--line); border-top: 2px solid var(--brass); padding: 2rem 1.75rem 1.75rem; }
+    .frente h3 { font-size: 1.55rem; color: var(--ink); margin-bottom: 0.6rem; }
+    .frente-lead { font-family: var(--serif); font-style: italic; font-size: 1.05rem; line-height: 1.5; color: var(--ink); margin-bottom: 1.5rem; }
+    .modo + .modo { margin-top: 1.4rem; }
+    .modo-label { font-size: 0.8rem; font-weight: 600; color: var(--cyan-ink); margin-bottom: 0.35rem; }
+    .modo p { font-size: 0.95rem; line-height: 1.72; color: var(--body); }
+    .frente-link { display: inline-block; margin-top: 1.5rem; font-size: 0.85rem; font-weight: 500; color: var(--ink); text-decoration: none; border-bottom: 1px solid var(--brass); padding-bottom: 2px; }
+    .frente-link:hover { color: var(--cyan-ink); }
+
+    /* Como atua em petróleo */
+    #como-atua .icp-list { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+    .section.dark .icp-item { border-top-color: rgba(184,145,80,0.45); }
+    .section.dark .icp-item h3 { color: #f4f0e8; }
+    .section.dark .icp-item p { color: #c4d4e3; }
+
+    .qa-links { display: flex; flex-wrap: wrap; gap: 0.5rem 2rem; }
+    .tangram-wrap { width: min(100%, 400px); }
+
+    @media (max-width: 940px) {
+      .frentes { grid-template-columns: minmax(0, 1fr); }
+      #como-atua .icp-list { grid-template-columns: minmax(0, 1fr); }
+      #posicionamento .hero-art { order: 2; }
+      #posicionamento .tangram-wrap { width: min(70%, 260px); }
+    }
+    @media (max-width: 600px) {
+      .pubs { padding: 1.4rem 1rem 2rem; }
+      .pubs-list li { font-size: 1.08rem; }
+      .frente { padding: 1.6rem 1.25rem; }
+    }
+    #atuacao::after { display: none; }
+    #atuacao::before {
+      background-image:
+        repeating-linear-gradient(45deg,  rgba(13,42,74,0.05) 0 1px, transparent 1px 104px),
+        repeating-linear-gradient(-45deg, rgba(13,42,74,0.04) 0 1px, transparent 1px 104px);
+    }
+    @media (max-width: 600px) { #posicionamento .hero-grid { padding-top: 3rem; } }
   </style>
 </head>
 <body>
@@ -575,10 +628,9 @@
     <a href="#posicionamento" class="nav-brand" aria-label="RMIRA"><svg class="nav-logo" viewBox="-1.07 0.76 10.13 6.48" role="img" aria-label="RMIRA Advocacia"><polygon points="3.06,6.56 3.06,0.96 5.86,3.76"/><polygon points="8.86,6.55 6.06,3.76 8.86,0.96"/><polygon points="0.54,0.96 0.54,3.75 -0.86,2.35"/><polygon points="5.97,3.97 7.37,5.37 5.97,6.77 4.57,5.37" class="key"/><polygon points="2.69,7.04 0.71,5.06 2.69,3.08"/><polygon points="0.72,0.96 2.7,0.96 2.7,2.94"/><polygon points="-0.87,2.73 0.54,4.13 0.54,6.93 -0.87,5.53"/></svg><span class="nav-word">RMIRA</span></a>
     <ul class="nav-links">
       <li><a href="#atuacao">Atuação</a></li>
-      <li><a href="#para-quem">Para quem</a></li>
       <li><a href="#quem-assina">Quem assina</a></li>
-      <li><a href="#contato">Contato</a></li>
       <li><a href="/artigos/">Artigos</a></li>
+      <li><a href="#contato">Contato</a></li>
       <li><a href="https://www.linkedin.com/in/rennanmira/" target="_blank" class="li">Rennan Mira ↗</a></li>
     </ul>
     <button class="nav-ham" id="hamBtn" aria-label="Menu">
@@ -588,29 +640,23 @@
 
   <div class="nav-mobile" id="navMobile">
     <a href="#atuacao">Atuação</a>
-    <a href="#para-quem">Para quem</a>
     <a href="#quem-assina">Quem assina</a>
-    <a href="#contato">Contato</a>
     <a href="/artigos/">Artigos</a>
+    <a href="#contato">Contato</a>
     <a href="https://www.linkedin.com/in/rennanmira/" target="_blank">Rennan Mira ↗</a>
   </div>
 
-  <!-- A · POSICIONAMENTO -->
+  <!-- A · PRIMEIRA TELA -->
   <section id="posicionamento">
     <div class="hero-grid">
       <div class="hero-copy">
-        <div class="hero-kicker">Do blueprint ao enforcement</div>
         <h1 class="hero-title">
-          Mercado de capitais:<br>
-          crédito estruturado, <span class="hl">FIDC</span><br>
-          e recuperação de ativos.
+          Advocacia patrimonial<br>
+          para empresas,<br>
+          famílias e pessoas.
         </h1>
         <p class="hero-sub">
-          Estruturação de FIDCs e operações de crédito, recuperação de carteiras
-          inadimplentes e a eficiência tributária de cada etapa, medida no caixa
-          do veículo. Quem assina o documento
-          conhece a tese de investimento, a régua do investidor sênior e o atrito
-          regulatório antes de o cedente sentar à mesa.
+          Patrimônio, investimentos e sucessão, no consultivo e no contencioso, sob a condução pessoal do advogado que assina.
         </p>
       </div>
       <div class="hero-art" aria-hidden="true">
@@ -632,73 +678,72 @@
         </div>
       </div>
     </div>
+    <div class="pubs">
+      <span class="pubs-label">Análises publicadas em</span>
+      <ul class="pubs-list"><li>ConJur</li><li>JOTA</li><li>Capital Aberto</li></ul>
+    </div>
   </section>
 
-  <!-- ATUAÇÃO · O CICLO -->
-  <section id="atuacao" class="section dark">
+  <!-- ATUAÇÃO · TRÊS FRENTES -->
+  <section id="atuacao" class="section">
     <div class="section-in reveal">
       <div class="sec-label"><svg class="lbl-tg" viewBox="0 0 14 14" width="17" height="17" aria-hidden="true"><polygon class="p p1" points="0,3.5 7,3.5 0,10.5"/><polygon class="p p2" points="7,3.5 7,10.5 0,10.5"/><polygon class="p p3" points="7,0 14,7 7,7"/><polygon class="p p4" points="7,7 14,7 7,14"/></svg>Atuação</div>
       <div class="section-header">
-        <h2 class="section-title">O ciclo do ativo<br><em>de crédito.</em></h2>
-        <p class="section-desc">A tese é de crédito. Estruturação, recuperação de ativos e eficiência tributária operam como etapas do mesmo mandato, da originação da carteira à realização em caixa.</p>
+        <h2 class="section-title">Planejamento e defesa<br><em>do patrimônio.</em></h2>
+        <p class="section-desc">Estruturar com antecedência e, quando o conflito se impõe, conduzir a negociação e a defesa em juízo.</p>
       </div>
-      <div class="cycle-rail">
-        <div class="cycle-step">
-          <div class="cycle-num">01</div>
-          <h3 class="cycle-title">Tese</h3>
-          <p>Leitura do crédito antes do desenho da solução. Due diligence de carteira, precificação do NPL e mapeamento regulatório, com o desconto calibrado para sobreviver ao comitê do investidor.</p>
+      <div class="frentes">
+        <div class="frente">
+          <h3>Empresas</h3>
+          <p class="frente-lead">Fundamentos jurídicos para que a empresa cresça com sócios alinhados e risco sob controle.</p>
+          <div class="modo"><div class="modo-label">Consultivo</div>
+            <p>Sociedade e acordo de sócios, entrada e saída de sócio, sucessão empresarial, contratos empresariais, planejamento e regularização tributária, operações de crédito e garantias.</p></div>
+          <div class="modo"><div class="modo-label">Contencioso</div>
+            <p>Disputas entre sócios, cobrança e recuperação de créditos, defesa em execuções e ações bancárias, discussões tributárias.</p></div>
+          <a class="frente-link" href="/empresas/">Ver em detalhe&nbsp;&#8594;</a>
         </div>
-        <div class="cycle-step">
-          <div class="cycle-num">02</div>
-          <h3 class="cycle-title">Blueprint</h3>
-          <p>Estruturação do veículo sob a RCVM 175 e a RCVM 240. Regulamento, cessão master e política de investimento desenhados a partir do que o gestor precisa defender em comitê.</p>
+        <div class="frente">
+          <h3>Famílias</h3>
+          <p class="frente-lead">Patrimônio organizado e convivência preservada de uma geração à seguinte, com a discrição que o tema exige.</p>
+          <div class="modo"><div class="modo-label">Consultivo</div>
+            <p>Planejamento patrimonial e sucessório, proteção patrimonial, holding familiar, fundos exclusivos e veículos de investimento da família, governança e sucessão na empresa da família, testamento e doação, pacto antenupcial e união estável, inventário e partilha consensuais.</p></div>
+          <div class="modo"><div class="modo-label">Contencioso</div>
+            <p>Inventários litigiosos e disputas entre herdeiros, divórcio e dissolução de união estável, pensão alimentícia, conflitos entre sócios da mesma família.</p></div>
+          <a class="frente-link" href="/familias/">Ver em detalhe&nbsp;&#8594;</a>
         </div>
-        <div class="cycle-step">
-          <div class="cycle-num">03</div>
-          <h3 class="cycle-title">Execução</h3>
-          <p>Funding e distribuição. Suporte a emissões de CRA, CRI e debêntures no mid-market, opinião legal e interlocução com o investidor sênior até o closing.</p>
-        </div>
-        <div class="cycle-step">
-          <div class="cycle-num">04</div>
-          <h3 class="cycle-title">Realização</h3>
-          <p>O ciclo segue depois do closing. Tese de retomada por cluster de ativo, enforcement de garantias sob a Lei 14.112/2020 e a eficiência tributária da recuperação, medida no caixa do veículo.</p>
-        </div>
-      </div>
-      <div class="deepen">
-        <div class="deepen-label">Aprofunde-se em cada frente</div>
-        <div class="deepen-links">
-          <a href="/fidc/">Estruturação de FIDC</a>
-          <a href="/recuperacao-de-carteiras/">Recuperação de carteiras e crédito inadimplente</a>
-          <a href="/eficiencia-tributaria/">Eficiência tributária do ciclo do ativo</a>
+        <div class="frente">
+          <h3>Pessoas</h3>
+          <p class="frente-lead">O mesmo rigor técnico aplicado às decisões e aos conflitos que definem a vida de cada um.</p>
+          <div class="modo"><div class="modo-label">Consultivo</div>
+            <p>Compra, venda, locação e regularização de imóveis, contratos, renegociação de dívidas, tributação na compra, venda, doação e herança de bens.</p></div>
+          <div class="modo"><div class="modo-label">Contencioso</div>
+            <p>Defesa em cobranças e execuções, ações contra bancos e empresas, conflitos de locação e vizinhança, discussões tributárias sobre a transmissão de bens, indenizações.</p></div>
+          <a class="frente-link" href="/pessoas/">Ver em detalhe&nbsp;&#8594;</a>
         </div>
       </div>
     </div>
   </section>
 
-  <!-- PARA QUEM -->
-  <section id="para-quem" class="section">
+  <!-- COMO ATUA -->
+  <section id="como-atua" class="section dark">
     <div class="section-in reveal">
-      <div class="sec-label"><svg class="lbl-tg" viewBox="0 0 14 14" width="17" height="17" aria-hidden="true"><polygon class="p p1" points="0,3.5 7,3.5 0,10.5"/><polygon class="p p2" points="7,3.5 7,10.5 0,10.5"/><polygon class="p p3" points="7,0 14,7 7,7"/><polygon class="p p4" points="7,7 14,7 7,14"/></svg>Para quem</div>
+      <div class="sec-label"><svg class="lbl-tg" viewBox="0 0 14 14" width="17" height="17" aria-hidden="true"><polygon class="p p1" points="0,3.5 7,3.5 0,10.5"/><polygon class="p p2" points="7,3.5 7,10.5 0,10.5"/><polygon class="p p3" points="7,0 14,7 7,7"/><polygon class="p p4" points="7,7 14,7 7,14"/></svg>Como atua</div>
       <div class="section-header">
-        <h2 class="section-title">Mandatos concentrados<br><em>em quatro perfis.</em></h2>
-        <p class="section-desc">O recorte vem da prática, dentro e fora do buy side, nos mandatos que percorreram esse ciclo nos últimos anos.</p>
+        <h2 class="section-title">O advogado que assina<br><em>conduz o caso.</em></h2>
+        <p class="section-desc">Atendimento pessoal e critérios definidos desde o primeiro contato.</p>
       </div>
       <div class="icp-list">
         <div class="icp-item">
-          <h3>Gestoras de FIDC mid e small market</h3>
-          <p>Gestoras independentes com PL entre R$ 50 mi e R$ 800 mi, jurídico interno enxuto e cadência regular de operações novas. Estruturação de veículos, parecer regulatório recorrente e suporte em distribuição de cotas.</p>
+          <h3>Condução pessoal</h3>
+          <p>A primeira conversa, a estratégia, a redação e o acompanhamento ficam com o mesmo advogado, do início ao encerramento.</p>
         </div>
         <div class="icp-item">
-          <h3>Fintechs de crédito</h3>
-          <p>Originadoras, SCDs e plataformas com captação institucional confirmada e funding em desenho. Estrutura defensável diante do investidor sênior, cessão master e compliance BACEN/CVM resolvido antes do closing.</p>
+          <h3>Avaliação prévia</h3>
+          <p>Nenhum compromisso é assumido antes do exame do caso. A proposta só é apresentada quando há um caminho jurídico consistente.</p>
         </div>
         <div class="icp-item">
-          <h3>Securitizadoras e bancos mid-market</h3>
-          <p>Coordenadores e securitizadoras independentes em emissões mid-market. Legal opinion e revisão de prospecto no ritmo do book, com suporte em estruturações lastreadas.</p>
-        </div>
-        <div class="icp-item">
-          <h3>Fundos de distressed e special situations</h3>
-          <p>Gestoras de ativos depreciados e NPL em que o desconto da carteira depende da tese jurídica. Due diligence pré-aquisição, estruturação e execução da tese de retomada por quem precificou o ativo.</p>
+          <h3>Escopo definido</h3>
+          <p>Escopo, prazo e entregáveis são fixados por escrito antes do início, com prestação de contas a cada etapa.</p>
         </div>
       </div>
     </div>
@@ -717,10 +762,14 @@
         </div>
         <div class="qa-bio">
           <h3 class="qa-name">Rennan Mira</h3>
-          <div class="qa-role">Advogado &middot; Mercado de Capitais</div>
-          <p>Atuação na interseção entre direito e crédito, dentro e fora do buy side — da tese de investimento ao enforcement da garantia. A RMIRA é a formalização dessa prática: mandatos concentrados e execução direta, sem camadas de intermediação.</p>
-          <p>As análises do escritório sobre regulação, FIDC e crédito estruturado são publicadas em veículos jurídicos e no LinkedIn.</p>
-          <a class="qa-link" href="https://www.linkedin.com/in/rennanmira/" target="_blank" rel="noopener">Perfil e análises no LinkedIn&nbsp;&#8599;</a>
+          <div class="qa-role">Advogado</div>
+          <p>Atua em direito patrimonial e mercado de capitais e assessora empresas, famílias e pessoas em patrimônio, investimentos e sucessão, no consultivo e no contencioso.</p>
+          <p>Antes de constituir a RMIRA, foi responsável pelo jurídico de uma gestora de investimentos e integrou a diretoria de uma fintech de crédito, do lado de quem estrutura operações, toma decisões e responde pelos resultados. Dessa experiência vem o método do escritório: compreender o contexto econômico e patrimonial de cada questão, medir risco, custo e tempo e só então escolher entre negociar e litigar.</p>
+          <p>O escritório leva o nome de quem responde por ele, e cada caso fica com Rennan Mira do primeiro contato ao encerramento. Publica análises no ConJur, no JOTA e na Capital Aberto e é pós-graduando em Direito Tributário pela PUC-SP.</p>
+          <div class="qa-links">
+            <a class="qa-link" href="/artigos/">Artigos publicados&nbsp;&#8594;</a>
+            <a class="qa-link" href="https://www.linkedin.com/in/rennanmira/" target="_blank" rel="noopener">Perfil no LinkedIn&nbsp;&#8599;</a>
+          </div>
         </div>
       </div>
     </div>
@@ -731,8 +780,8 @@
     <div class="contato-top">
       <div class="contato-top-in">
         <div class="sec-label"><svg class="lbl-tg" viewBox="0 0 14 14" width="17" height="17" aria-hidden="true"><polygon class="p p1" points="0,3.5 7,3.5 0,10.5"/><polygon class="p p2" points="7,3.5 7,10.5 0,10.5"/><polygon class="p p3" points="7,0 14,7 7,7"/><polygon class="p p4" points="7,7 14,7 7,14"/></svg>Contato</div>
-        <h2 class="contato-title">Conversas técnicas,<br><em>sob agendamento.</em></h2>
-        <p class="contato-desc">Mandatos novos entram por contato direto: e-mail técnico, agenda mediada ou indicação. Resposta em até 24 horas úteis.</p>
+        <h2 class="contato-title">Contato direto,<br><em>com quem assina.</em></h2>
+        <p class="contato-desc">Para uma primeira avaliação, envie por e-mail um breve resumo da situação.</p>
       </div>
     </div>
     <div class="contato-body">
@@ -746,7 +795,8 @@
         </div>
         <div class="contato-table">
           <div class="contato-row"><span class="contato-key">E-mail</span><span class="contato-val"><a href="mailto:contato@rmira.com.br">contato@rmira.com.br</a></span></div>
-          <div class="contato-row"><span class="contato-key">Sede</span><span class="contato-val">Av. Paulista 1.106, Sala 01 &middot; São Paulo / SP</span></div>
+          <!-- Telefone ou WhatsApp do escritório: incluir aqui quando definido. -->
+          <div class="contato-row"><span class="contato-key">Endereço</span><span class="contato-val">Av. Paulista 1.106, Sala 01 &middot; São Paulo / SP</span></div>
           <div class="contato-row"><span class="contato-key">Web</span><span class="contato-val"><a href="https://www.rmira.com.br">rmira.com.br</a></span></div>
         </div>
       </div>
