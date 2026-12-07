@@ -23,8 +23,8 @@
   <script type="application/ld+json">
   {"@context": "https://schema.org", "@type": "LegalService", "name": "RMIRA Advocacia", "url": "https://rmira.com.br", "email": "contato@rmira.com.br", "image": "https://rmira.com.br/og.png", "address": {"@type": "PostalAddress", "streetAddress": "Av. Paulista, 1.106, Sala 01", "addressLocality": "São Paulo", "addressRegion": "SP", "addressCountry": "BR"}, "founder": {"@type": "Person", "name": "Rennan Mira", "jobTitle": "Advogado", "knowsAbout": ["Direito patrimonial", "Direito societário", "Direito tributário", "Contratos empresariais", "Direito bancário", "Recuperação de créditos", "Planejamento patrimonial e sucessório", "Direito de família e sucessões", "Direito imobiliário", "Mercado de capitais"], "sameAs": ["https://www.linkedin.com/in/rennanmira/"]}, "knowsAbout": ["Direito patrimonial", "Direito societário", "Direito tributário", "Contratos empresariais", "Direito bancário", "Recuperação de créditos", "Planejamento patrimonial e sucessório", "Direito de família e sucessões", "Direito imobiliário", "Mercado de capitais"], "areaServed": "BR"}
   </script>
-  <link rel="preload" href="/fonts/fraunces-normal-latin.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="preload" href="/fonts/inter-normal-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="/fonts/newsreader-normal-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="/fonts/plex-400-normal-latin.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="/fonts/marcellus-normal-latin.woff2" as="font" type="font/woff2" crossorigin>
   <style>
     @font-face {
@@ -44,19 +44,19 @@
       unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-A7FF;
     }
     /* ── Fontes (self-hosted) ── */
-    @font-face { font-family: 'Fraunces'; font-style: normal; font-weight: 300; font-display: swap; src: url('/fonts/fraunces-normal-latin.woff2') format('woff2'); unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }
+    @font-face { font-family: 'Fraunces'; font-style: normal; font-weight: 300; font-display: swap; src: url('/fonts/newsreader-normal-latin.woff2') format('woff2'); unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }
     @font-face { font-family: 'Fraunces'; font-style: normal; font-weight: 300; font-display: swap; src: url('/fonts/fraunces-normal-latin-ext.woff2') format('woff2'); unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-A7FF; }
-    @font-face { font-family: 'Fraunces'; font-style: normal; font-weight: 400; font-display: swap; src: url('/fonts/fraunces-normal-latin.woff2') format('woff2'); unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }
+    @font-face { font-family: 'Fraunces'; font-style: normal; font-weight: 400; font-display: swap; src: url('/fonts/newsreader-normal-latin.woff2') format('woff2'); unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }
     @font-face { font-family: 'Fraunces'; font-style: normal; font-weight: 400; font-display: swap; src: url('/fonts/fraunces-normal-latin-ext.woff2') format('woff2'); unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-A7FF; }
-    @font-face { font-family: 'Fraunces'; font-style: normal; font-weight: 500; font-display: swap; src: url('/fonts/fraunces-normal-latin.woff2') format('woff2'); unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }
+    @font-face { font-family: 'Fraunces'; font-style: normal; font-weight: 500; font-display: swap; src: url('/fonts/newsreader-normal-latin.woff2') format('woff2'); unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }
     @font-face { font-family: 'Fraunces'; font-style: normal; font-weight: 500; font-display: swap; src: url('/fonts/fraunces-normal-latin-ext.woff2') format('woff2'); unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-A7FF; }
     @font-face { font-family: 'Fraunces'; font-style: italic; font-weight: 400; font-display: swap; src: url('/fonts/fraunces-italic-latin.woff2') format('woff2'); unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }
     @font-face { font-family: 'Fraunces'; font-style: italic; font-weight: 400; font-display: swap; src: url('/fonts/fraunces-italic-latin-ext.woff2') format('woff2'); unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-A7FF; }
-    @font-face { font-family: 'Inter'; font-style: normal; font-weight: 400; font-display: swap; src: url('/fonts/inter-normal-latin.woff2') format('woff2'); unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }
+    @font-face { font-family: 'Inter'; font-style: normal; font-weight: 400; font-display: swap; src: url('/fonts/plex-400-normal-latin.woff2') format('woff2'); unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }
     @font-face { font-family: 'Inter'; font-style: normal; font-weight: 400; font-display: swap; src: url('/fonts/inter-normal-latin-ext.woff2') format('woff2'); unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-A7FF; }
-    @font-face { font-family: 'Inter'; font-style: normal; font-weight: 500; font-display: swap; src: url('/fonts/inter-normal-latin.woff2') format('woff2'); unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }
+    @font-face { font-family: 'Inter'; font-style: normal; font-weight: 500; font-display: swap; src: url('/fonts/plex-400-normal-latin.woff2') format('woff2'); unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }
     @font-face { font-family: 'Inter'; font-style: normal; font-weight: 500; font-display: swap; src: url('/fonts/inter-normal-latin-ext.woff2') format('woff2'); unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-A7FF; }
-    @font-face { font-family: 'Inter'; font-style: normal; font-weight: 600; font-display: swap; src: url('/fonts/inter-normal-latin.woff2') format('woff2'); unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }
+    @font-face { font-family: 'Inter'; font-style: normal; font-weight: 600; font-display: swap; src: url('/fonts/plex-400-normal-latin.woff2') format('woff2'); unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }
     @font-face { font-family: 'Inter'; font-style: normal; font-weight: 600; font-display: swap; src: url('/fonts/inter-normal-latin-ext.woff2') format('woff2'); unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-A7FF; }
     @font-face { font-family: 'Inter'; font-style: italic; font-weight: 400; font-display: swap; src: url('/fonts/inter-italic-latin.woff2') format('woff2'); unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }
     @font-face { font-family: 'Inter'; font-style: italic; font-weight: 400; font-display: swap; src: url('/fonts/inter-italic-latin-ext.woff2') format('woff2'); unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-A7FF; }
@@ -71,12 +71,12 @@
       --bg:        #fcfcfa;                 /* branco-galeria */
       --surface:   #ffffff;
       --navy:      #0b2230;                 /* petróleo — fundos escuros (par do filtro do logo) */
-      --brass:     #b89150;                 /* acento quente — fios e ênfase */
-      --brass-dim: rgba(184,145,80,0.5);    /* construção / hairline */
+      --brass:     #a9784e;                 /* acento quente — fios e ênfase */
+      --brass-dim: rgba(169,120,78,0.5);    /* construção / hairline */
       --ink:       #0d2a4a;
       --body:      #36465a;
       --muted:     #5e6d7d;
-      --cyan:      #0b9ee1;                 /* marca — cor exata do logo */
+      --cyan:      #4a90a4;                 /* marca — cor exata do logo */
       --cyan-ink:  #0d76b9;                 /* cian profundo p/ texto pequeno (contraste) */
       --line:      rgba(13,42,74,0.13);
       --line-soft: rgba(13,42,74,0.07);
@@ -108,7 +108,7 @@
     nav {
       position: sticky; top: 0; z-index: 100;
       background: rgba(11,34,48,0.90); backdrop-filter: saturate(150%) blur(10px);
-      border-bottom: 1px solid rgba(184,145,80,0.28);
+      border-bottom: 1px solid rgba(169,120,78,0.28);
       display: flex; align-items: center; justify-content: space-between;
       padding: 0 2.5rem; height: 56px;
       overflow: hidden;
@@ -149,7 +149,7 @@
     .nav-mobile a { display: block; font-family: var(--serif); font-size: 1.55rem; font-weight: 500; color: #f2f6fa; text-decoration: none; padding: 0.95rem 0; border-bottom: 1px solid rgba(255,255,255,0.09); opacity: 0; transform: translateY(10px); transition: opacity 0.35s ease, transform 0.35s ease; }
     .nav-mobile.open { opacity: 1; pointer-events: auto; }
     .nav-mobile.open a { opacity: 1; transform: none; }
-    .nav-mobile a:last-child { border-bottom: none; color: #79c5f0; }
+    .nav-mobile a:last-child { border-bottom: none; color: #9cc3cf; }
     .nav-mobile a:nth-child(2) { transition-delay: 0.04s; } .nav-mobile a:nth-child(3) { transition-delay: 0.08s; } .nav-mobile a:nth-child(4) { transition-delay: 0.12s; } .nav-mobile a:nth-child(5) { transition-delay: 0.16s; } .nav-mobile a:nth-child(6) { transition-delay: 0.2s; } .nav-mobile a:nth-child(7) { transition-delay: 0.24s; }
 
     /* ── Section label ── */
@@ -163,7 +163,7 @@
       align-items: center; padding: 2.75rem 2.5rem 3.5rem;
       max-width: 1280px; margin: 0 auto;
     }
-    .hero-kicker { display: flex; align-items: center; gap: 0.75rem; font-size: 0.66rem; font-weight: 600; letter-spacing: 0.22em; color: #79c5f0; text-transform: uppercase; margin-bottom: 1.5rem; }
+    .hero-kicker { display: flex; align-items: center; gap: 0.75rem; font-size: 0.66rem; font-weight: 600; letter-spacing: 0.22em; color: #9cc3cf; text-transform: uppercase; margin-bottom: 1.5rem; }
     .hero-kicker::before { content: ''; display: block; width: 2.25rem; height: 2px; background: var(--brass); }
     .hero-title { font-size: clamp(2.5rem, 5.6vw, 4.1rem); font-weight: 400; line-height: 1.02; letter-spacing: -0.015em; margin-bottom: 1.75rem; color: #f5f8fb; }
     .hero-title em { font-weight: 400; }
@@ -246,7 +246,7 @@
     #atuacao .section-header { margin-bottom: 2.25rem; }
     #atuacao .cycle-step p { font-size: 0.95rem; line-height: 1.8; }
     #atuacao .deepen { margin-top: 3.25rem; padding-top: 2rem; }
-    .section.dark .sec-label { color: #79c5f0; }
+    .section.dark .sec-label { color: #9cc3cf; }
     .section.dark .section-title { color: #f2f6fa; }
     .section.dark .section-desc { color: #c4d4e3; }
 
@@ -264,7 +264,7 @@
 
     /* ── Contato ── */
     #contato { display: flex; flex-direction: column; justify-content: center; min-height: calc(100vh - 56px); background: var(--navy); color: #c8d8e8; scroll-margin-top: 48px; }
-    #contato .sec-label { color: #79c5f0; }
+    #contato .sec-label { color: #9cc3cf; }
     .contato-top { padding: 1.75rem 2.5rem 1.25rem; border-bottom: 1px solid rgba(255,255,255,0.08); }
     .contato-top-in, .contato-body-in, .contato-footer-in { max-width: 1280px; margin: 0 auto; width: 100%; }
     .contato-title { font-family: var(--serif); font-size: clamp(1.5rem, 2.6vw, 2.15rem); font-weight: 400; color: #f2f6fa; line-height: 1.1; margin-bottom: 0.6rem; }
@@ -275,7 +275,7 @@
     .contato-table { display: flex; flex-direction: column; justify-content: center; padding: 1rem 2.5rem; }
     .contato-row { display: flex; justify-content: space-between; align-items: baseline; padding: 0.5rem 0; border-bottom: 1px solid rgba(255,255,255,0.08); gap: 2rem; }
     .contato-row:last-child { border-bottom: none; }
-    .contato-key { font-size: 0.58rem; font-weight: 600; letter-spacing: 0.18em; color: #79c5f0; text-transform: uppercase; white-space: nowrap; }
+    .contato-key { font-size: 0.58rem; font-weight: 600; letter-spacing: 0.18em; color: #9cc3cf; text-transform: uppercase; white-space: nowrap; }
     .contato-val { font-size: 0.84rem; color: #e0ecf4; text-align: right; }
     .contato-val a { color: inherit; text-decoration: none; border-bottom: 1px solid rgba(255,255,255,0.2); padding-bottom: 2px; transition: border-color 0.2s; }
     .contato-val a:hover { border-color: var(--cyan); }
@@ -283,7 +283,7 @@
     .contato-footer-in { display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 1rem; }
     .footer-copy { font-family: var(--serif); font-size: 1rem; color: #9ab5cc; }
     .footer-copy .r { color: var(--cyan); font-weight: 500; }
-    .footer-back { font-size: 0.74rem; letter-spacing: 0.04em; color: #79c5f0; text-decoration: none; }
+    .footer-back { font-size: 0.74rem; letter-spacing: 0.04em; color: #9cc3cf; text-decoration: none; }
     .footer-back:hover { color: #ffffff; }
 
     /* ── Responsive ── */
@@ -330,20 +330,20 @@
     .cycle-step:nth-child(2)::before { animation-delay: 3s; }
     .cycle-step:nth-child(3)::before { animation-delay: 6s; }
     .cycle-step:nth-child(4)::before { animation-delay: 9s; }
-    @keyframes cycleMark { 0%, 20% { background: var(--cyan); box-shadow: 0 0 0 4px rgba(11,158,225,0.16); } 27%, 100% { background: var(--navy); box-shadow: 0 0 0 0 rgba(11,158,225,0); } }
-    .cycle-num { font-size: 0.6rem; font-weight: 600; letter-spacing: 0.18em; color: #79c5f0; }
+    @keyframes cycleMark { 0%, 20% { background: var(--cyan); box-shadow: 0 0 0 4px rgba(74,144,164,0.16); } 27%, 100% { background: var(--navy); box-shadow: 0 0 0 0 rgba(74,144,164,0); } }
+    .cycle-num { font-size: 0.6rem; font-weight: 600; letter-spacing: 0.18em; color: #9cc3cf; }
     .cycle-title { font-family: var(--serif); font-size: 1.35rem; font-weight: 500; color: #f2f6fa; margin: 0.4rem 0 0.55rem; animation: cycleTitle 12s infinite; }
     .cycle-step:nth-child(2) .cycle-title { animation-delay: 3s; }
     .cycle-step:nth-child(3) .cycle-title { animation-delay: 6s; }
     .cycle-step:nth-child(4) .cycle-title { animation-delay: 9s; }
-    @keyframes cycleTitle { 0%, 20% { color: #6fc6f2; } 27%, 100% { color: #f2f6fa; } }
+    @keyframes cycleTitle { 0%, 20% { color: #9cc3cf; } 27%, 100% { color: #f2f6fa; } }
     .cycle-step p { font-size: 0.875rem; line-height: 1.7; color: rgba(242,246,250,0.78); margin: 0; }
     .section.dark .section-desc { color: rgba(242,246,250,0.85); }
     .deepen { margin-top: 3.25rem; padding-top: 2rem; border-top: 1px solid var(--brass-dim); max-width: 100%; }
     .deepen-label { font-size: 0.64rem; font-weight: 600; letter-spacing: 0.18em; text-transform: uppercase; color: var(--brass); margin-bottom: 1.1rem; }
     .deepen-links { display: flex; flex-wrap: wrap; gap: 0.6rem 2.25rem; max-width: 100%; }
     .deepen-links a { font-family: var(--serif); font-size: 1rem; color: #f2f6fa; text-decoration: none; border-bottom: 1px solid var(--brass); padding-bottom: 3px; line-height: 1.4; }
-    .deepen-links a:hover { color: #79c5f0; border-bottom-color: #79c5f0; }
+    .deepen-links a:hover { color: #9cc3cf; border-bottom-color: #9cc3cf; }
     /* ===== Para quem ===== */
     .icp-list { margin-top: 3.25rem; display: grid; grid-template-columns: repeat(4, 1fr); gap: 2.75rem; }
     .icp-item { padding-top: 2rem; border-top: 1px solid var(--brass-dim); }
@@ -453,7 +453,7 @@
     }
     .nav-links a { color: #b9cbd9; }
     .nav-links a:hover { color: var(--cyan); }
-    .nav-links a.li { color: #79c5f0; }
+    .nav-links a.li { color: #9cc3cf; }
     .nav-ham span { background: #dbe6ee; }
 
     /* Variante opcional — barra transparente sobre o hero, petróleo ao rolar.
@@ -461,7 +461,7 @@
     nav { background: transparent; border-bottom-color: transparent;
            transition: background .3s ease, border-color .3s ease; }
     nav.solid { background: rgba(11,34,48,0.92);
-                 border-bottom-color: rgba(184,145,80,0.28); }
+                 border-bottom-color: rgba(169,120,78,0.28); }
     */
     /* ══════════════════════════════════════════════════════════════════
        TANGRAM DE FUNDO — camada puramente decorativa.
@@ -576,7 +576,7 @@
     /* Faixa de publicações dentro da primeira tela (escura) */
     .pubs { position: relative; z-index: 2; max-width: 1280px; margin: 0 auto; padding: 1.6rem 2.5rem 2.6rem;
       display: flex; flex-wrap: wrap; align-items: baseline; gap: 0.6rem 2.25rem;
-      border-top: 1px solid rgba(184,145,80,0.35); }
+      border-top: 1px solid rgba(169,120,78,0.35); }
     .pubs-label { font-size: 0.8rem; color: #9fb3c5; }
     .pubs-list { display: flex; flex-wrap: wrap; gap: 0.4rem 2.25rem; list-style: none; }
     .pubs-list li { font-family: var(--serif); font-size: 1.2rem; color: #f4f0e8; }
@@ -594,7 +594,7 @@
 
     /* Como atua em petróleo */
     #como-atua .icp-list { grid-template-columns: repeat(3, minmax(0, 1fr)); }
-    .section.dark .icp-item { border-top-color: rgba(184,145,80,0.45); }
+    .section.dark .icp-item { border-top-color: rgba(169,120,78,0.45); }
     .section.dark .icp-item h3 { color: #f4f0e8; }
     .section.dark .icp-item p { color: #c4d4e3; }
 
@@ -620,6 +620,61 @@
     }
     @media (max-width: 600px) { #posicionamento .hero-grid { padding-top: 3rem; } }
   </style>
+<style id="v4">
+/* ═══ v4 · editorial (dez/2026): Newsreader + IBM Plex Sans, bronze #A9784E, mineral #4A90A4 ═══ */
+@font-face{font-family:'Newsreader';font-style:normal;font-weight:200 800;font-display:swap;src:url('/fonts/newsreader-normal-latin.woff2') format('woff2');unicode-range:U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD}
+@font-face{font-family:'Newsreader';font-style:normal;font-weight:200 800;font-display:swap;src:url('/fonts/newsreader-normal-latin-ext.woff2') format('woff2');unicode-range:U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-A7FF}
+@font-face{font-family:'Newsreader';font-style:italic;font-weight:200 800;font-display:swap;src:url('/fonts/newsreader-italic-latin.woff2') format('woff2');unicode-range:U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD}
+@font-face{font-family:'Newsreader';font-style:italic;font-weight:200 800;font-display:swap;src:url('/fonts/newsreader-italic-latin-ext.woff2') format('woff2');unicode-range:U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-A7FF}
+@font-face{font-family:'IBM Plex Sans';font-style:normal;font-weight:400;font-display:swap;src:url('/fonts/plex-400-normal-latin.woff2') format('woff2');unicode-range:U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD}
+@font-face{font-family:'IBM Plex Sans';font-style:normal;font-weight:400;font-display:swap;src:url('/fonts/plex-400-normal-latin-ext.woff2') format('woff2');unicode-range:U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-A7FF}
+@font-face{font-family:'IBM Plex Sans';font-style:normal;font-weight:500;font-display:swap;src:url('/fonts/plex-500-normal-latin.woff2') format('woff2');unicode-range:U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD}
+@font-face{font-family:'IBM Plex Sans';font-style:normal;font-weight:500;font-display:swap;src:url('/fonts/plex-500-normal-latin-ext.woff2') format('woff2');unicode-range:U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-A7FF}
+@font-face{font-family:'IBM Plex Sans';font-style:normal;font-weight:600;font-display:swap;src:url('/fonts/plex-600-normal-latin.woff2') format('woff2');unicode-range:U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD}
+@font-face{font-family:'IBM Plex Sans';font-style:normal;font-weight:600;font-display:swap;src:url('/fonts/plex-600-normal-latin-ext.woff2') format('woff2');unicode-range:U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-A7FF}
+@font-face{font-family:'IBM Plex Sans';font-style:italic;font-weight:400;font-display:swap;src:url('/fonts/plex-400-italic-latin.woff2') format('woff2');unicode-range:U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD}
+@font-face{font-family:'IBM Plex Sans';font-style:italic;font-weight:400;font-display:swap;src:url('/fonts/plex-400-italic-latin-ext.woff2') format('woff2');unicode-range:U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-A7FF}
+:root{--serif:'Newsreader',Georgia,'Times New Roman',serif;--sans:'IBM Plex Sans',system-ui,-apple-system,'Segoe UI',Helvetica,Arial,sans-serif;--cyan:#4A90A4;--cyan-ink:#2E6F82;--brass:#A9784E;--brass-dim:rgba(169,120,78,.5);--line:rgba(12,35,42,.15);--line-soft:rgba(12,35,42,.08)}
+body{font-family:var(--sans);line-height:1.65}
+p,li{line-height:1.65}
+h1,h2,h3,.hero-title,.section-title{font-family:var(--serif);font-weight:400;font-optical-sizing:auto}
+.hero-title{letter-spacing:-.018em}
+.section-title{letter-spacing:-.012em}
+.section-desc{font-weight:400}
+/* Rótulos: numeração fina em bronze, texto simples, fio de 1px */
+.sec-label{display:flex;align-items:center;gap:1rem;font-family:var(--sans);font-size:.875rem;font-weight:400;letter-spacing:0;text-transform:none;color:var(--body)}
+.sec-label::after{content:'';flex:1 1 auto;border-top:1px solid var(--line)}
+.sec-label .sec-n{color:var(--brass);font-variant-numeric:tabular-nums;letter-spacing:.04em}
+.section.dark .sec-label,#contato .sec-label{color:#c4d4e3}
+.section.dark .sec-label::after,#contato .sec-label::after{border-top-color:rgba(244,240,232,.16)}
+.qa-role,.contato-key{text-transform:none;letter-spacing:0;font-family:var(--sans)}
+.qa-role{font-size:.9rem;font-weight:400;color:var(--body)}
+.contato-key{font-size:.8rem;font-weight:400;color:#9cc3cf}
+
+/* Primeira dobra: só o monograma; botão de contato */
+.tangram .stage{animation-name:stage-v4}
+@keyframes stage-v4{0%,30%{transform:scale(1)}46%,70%{transform:scale(.62)}86%,100%{transform:scale(1)}}
+.hero-cta{display:inline-block;margin-top:.35rem;padding:.85rem 1.5rem;border:1px solid var(--brass);border-radius:2px;color:#f4f0e8;font:500 .875rem/1 var(--sans);letter-spacing:.02em;text-decoration:none;transition:background-color .2s ease}
+.hero-cta:hover{background:rgba(169,120,78,.14)}
+.hero-cta:focus-visible{outline:2px solid var(--brass);outline-offset:3px}
+/* Atuação como índice editorial */
+.frentes{display:block;margin-top:3.5rem;border-bottom:1px solid var(--line)}
+.frente{display:grid;grid-template-columns:minmax(0,4fr) minmax(0,7fr);column-gap:4rem;row-gap:1.5rem;background:none;border:0;border-top:1px solid var(--line);padding:3.25rem 0 3.5rem}
+.frente h3{font-size:2rem;margin:0 0 .75rem;color:var(--ink)}
+.frente-lead{font-style:normal;font-size:1.1rem;line-height:1.55;color:var(--body);margin:0;max-width:30ch}
+.frente-head{grid-column:1}
+.frente-body{grid-column:2;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);column-gap:2.5rem;row-gap:1.5rem}
+.modo + .modo{margin-top:0}
+.modo-label{font-family:var(--sans);font-size:.875rem;font-weight:600;letter-spacing:0;color:#0C232A;margin-bottom:.5rem}
+.modo p{font-size:.95rem;line-height:1.65}
+.frente-link{grid-column:1/-1;justify-self:start;margin-top:.25rem;border-bottom-color:var(--brass)}
+.frente-link:hover{color:var(--ink);border-bottom-color:var(--ink)}
+@media (max-width:940px){.frente{grid-template-columns:minmax(0,1fr);padding:2.5rem 0}.frente-head,.frente-body{grid-column:1}.frente-body{grid-template-columns:minmax(0,1fr)}}
+@media (max-width:600px){.frente{padding:2.1rem 0}.frente h3{font-size:1.7rem}}
+/* Retrato limpo */
+.qa-portrait::before,.qa-portrait::after{display:none}
+.qa-portrait-guard{border-radius:2px}
+</style>
 </head>
 <body>
 
@@ -658,6 +713,7 @@
         <p class="hero-sub">
           Patrimônio, investimentos e sucessão, no consultivo e no contencioso, sob a condução pessoal do advogado que assina.
         </p>
+        <a class="hero-cta" href="#contato">Entrar em contato</a>
       </div>
       <div class="hero-art" aria-hidden="true">
         <!-- Tangram: as mesmas 7 peças formam o quadrado e o símbolo RMIRA. As posições finais são a geometria canônica do Módulo 16; a peça-chave acende no fecho. -->
@@ -674,7 +730,6 @@
               <polygon class="pc" style="--ex:-0.3px; --ey:0.7px;   --mx:-4.95px; --my:-1.82px; --mr:90deg"  points="0,8 2,6 6,6 4,8"/>
             </g>
           </svg>
-          <div class="tangram-lockup" aria-hidden="true"><div class="lk-name">RMIRA</div><div class="lk-desc"><span>A</span><span>D</span><span>V</span><span>O</span><span>C</span><span>A</span><span>C</span><span>I</span><span>A</span></div></div>
         </div>
       </div>
     </div>
@@ -687,38 +742,38 @@
   <!-- ATUAÇÃO · TRÊS FRENTES -->
   <section id="atuacao" class="section">
     <div class="section-in reveal">
-      <div class="sec-label"><svg class="lbl-tg" viewBox="0 0 14 14" width="17" height="17" aria-hidden="true"><polygon class="p p1" points="0,3.5 7,3.5 0,10.5"/><polygon class="p p2" points="7,3.5 7,10.5 0,10.5"/><polygon class="p p3" points="7,0 14,7 7,7"/><polygon class="p p4" points="7,7 14,7 7,14"/></svg>Atuação</div>
+      <div class="sec-label"><span class="sec-n">01</span><span class="sec-t">Atuação</span></div>
       <div class="section-header">
         <h2 class="section-title">Planejamento e defesa<br><em>do patrimônio.</em></h2>
         <p class="section-desc">Estruturar com antecedência e, quando o conflito se impõe, conduzir a negociação e a defesa em juízo.</p>
       </div>
       <div class="frentes">
         <div class="frente">
-          <h3>Empresas</h3>
-          <p class="frente-lead">Fundamentos jurídicos para que a empresa cresça com sócios alinhados e risco sob controle.</p>
-          <div class="modo"><div class="modo-label">Consultivo</div>
+          <div class="frente-head"><h3>Empresas</h3>
+          <p class="frente-lead">Fundamentos jurídicos para que a empresa cresça com sócios alinhados e risco sob controle.</p></div>
+          <div class="frente-body"><div class="modo"><div class="modo-label">Consultivo</div>
             <p>Sociedade e acordo de sócios, entrada e saída de sócio, sucessão empresarial, contratos empresariais, planejamento e regularização tributária, operações de crédito e garantias.</p></div>
           <div class="modo"><div class="modo-label">Contencioso</div>
             <p>Disputas entre sócios, cobrança e recuperação de créditos, defesa em execuções e ações bancárias, discussões tributárias.</p></div>
-          <a class="frente-link" href="/empresas/">Ver em detalhe&nbsp;&#8594;</a>
+          <a class="frente-link" href="/empresas/">Ver em detalhe&nbsp;&#8594;</a></div>
         </div>
         <div class="frente">
-          <h3>Famílias</h3>
-          <p class="frente-lead">Patrimônio organizado e convivência preservada de uma geração à seguinte, com a discrição que o tema exige.</p>
-          <div class="modo"><div class="modo-label">Consultivo</div>
+          <div class="frente-head"><h3>Famílias</h3>
+          <p class="frente-lead">Patrimônio organizado e convivência preservada de uma geração à seguinte, com a discrição que o tema exige.</p></div>
+          <div class="frente-body"><div class="modo"><div class="modo-label">Consultivo</div>
             <p>Planejamento patrimonial e sucessório, proteção patrimonial, holding familiar, fundos exclusivos e veículos de investimento da família, governança e sucessão na empresa da família, testamento e doação, pacto antenupcial e união estável, inventário e partilha consensuais.</p></div>
           <div class="modo"><div class="modo-label">Contencioso</div>
             <p>Inventários litigiosos e disputas entre herdeiros, divórcio e dissolução de união estável, pensão alimentícia, conflitos entre sócios da mesma família.</p></div>
-          <a class="frente-link" href="/familias/">Ver em detalhe&nbsp;&#8594;</a>
+          <a class="frente-link" href="/familias/">Ver em detalhe&nbsp;&#8594;</a></div>
         </div>
         <div class="frente">
-          <h3>Pessoas</h3>
-          <p class="frente-lead">O mesmo rigor técnico aplicado às decisões e aos conflitos que definem a vida de cada um.</p>
-          <div class="modo"><div class="modo-label">Consultivo</div>
+          <div class="frente-head"><h3>Pessoas</h3>
+          <p class="frente-lead">O mesmo rigor técnico aplicado às decisões e aos conflitos que definem a vida de cada um.</p></div>
+          <div class="frente-body"><div class="modo"><div class="modo-label">Consultivo</div>
             <p>Compra, venda, locação e regularização de imóveis, contratos, renegociação de dívidas, tributação na compra, venda, doação e herança de bens.</p></div>
           <div class="modo"><div class="modo-label">Contencioso</div>
             <p>Defesa em cobranças e execuções, ações contra bancos e empresas, conflitos de locação e vizinhança, discussões tributárias sobre a transmissão de bens, indenizações.</p></div>
-          <a class="frente-link" href="/pessoas/">Ver em detalhe&nbsp;&#8594;</a>
+          <a class="frente-link" href="/pessoas/">Ver em detalhe&nbsp;&#8594;</a></div>
         </div>
       </div>
     </div>
@@ -727,7 +782,7 @@
   <!-- COMO ATUA -->
   <section id="como-atua" class="section dark">
     <div class="section-in reveal">
-      <div class="sec-label"><svg class="lbl-tg" viewBox="0 0 14 14" width="17" height="17" aria-hidden="true"><polygon class="p p1" points="0,3.5 7,3.5 0,10.5"/><polygon class="p p2" points="7,3.5 7,10.5 0,10.5"/><polygon class="p p3" points="7,0 14,7 7,7"/><polygon class="p p4" points="7,7 14,7 7,14"/></svg>Como atua</div>
+      <div class="sec-label"><span class="sec-n">02</span><span class="sec-t">Como atua</span></div>
       <div class="section-header">
         <h2 class="section-title">O advogado que assina<br><em>conduz o caso.</em></h2>
         <p class="section-desc">Atendimento pessoal e critérios definidos desde o primeiro contato.</p>
@@ -752,7 +807,7 @@
   <!-- QUEM ASSINA -->
   <section id="quem-assina" class="section">
     <div class="section-in reveal">
-      <div class="sec-label"><svg class="lbl-tg" viewBox="0 0 14 14" width="17" height="17" aria-hidden="true"><polygon class="p p1" points="0,3.5 7,3.5 0,10.5"/><polygon class="p p2" points="7,3.5 7,10.5 0,10.5"/><polygon class="p p3" points="7,0 14,7 7,7"/><polygon class="p p4" points="7,7 14,7 7,14"/></svg>Quem assina</div>
+      <div class="sec-label"><span class="sec-n">03</span><span class="sec-t">Quem assina</span></div>
       <div class="qa-wrap">
         <div class="qa-portrait">
           <div class="qa-portrait-guard">
@@ -779,7 +834,7 @@
   <section id="contato">
     <div class="contato-top">
       <div class="contato-top-in">
-        <div class="sec-label"><svg class="lbl-tg" viewBox="0 0 14 14" width="17" height="17" aria-hidden="true"><polygon class="p p1" points="0,3.5 7,3.5 0,10.5"/><polygon class="p p2" points="7,3.5 7,10.5 0,10.5"/><polygon class="p p3" points="7,0 14,7 7,7"/><polygon class="p p4" points="7,7 14,7 7,14"/></svg>Contato</div>
+        <div class="sec-label"><span class="sec-n">04</span><span class="sec-t">Contato</span></div>
         <h2 class="contato-title">Contato direto,<br><em>com quem assina.</em></h2>
         <p class="contato-desc">Para uma primeira avaliação, envie por e-mail um breve resumo da situação.</p>
       </div>
