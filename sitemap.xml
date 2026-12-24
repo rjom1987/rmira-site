@@ -26,11 +26,6 @@
     <changefreq>weekly</changefreq>
   </url>
   <url>
-    <loc>https://rmira.com.br/artigos/arquivo/</loc>
-    <lastmod>2026-09-02</lastmod>
-    <changefreq>monthly</changefreq>
-  </url>
-  <url>
     <loc>https://rmira.com.br/empresas/</loc>
     <lastmod>2026-12-06</lastmod>
     <changefreq>monthly</changefreq>
@@ -139,5 +134,9 @@
     <loc>https://rmira.com.br/artigos/fidc-energia-curtailment-ressarcimento/</loc>
     <lastmod>2026-08-10</lastmod>
     <changefreq>yearly</changefreq>
+  </url>
+  <url>
+    <loc>https://rmira.com.br/mercado-de-capitais/</loc>
+    <changefreq>monthly</changefreq>
   </url>
 </urlset>

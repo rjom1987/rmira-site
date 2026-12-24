@@ -1,0 +1,63 @@
+/* RMIRA · ajustes de 2027. Carregado depois do estilo de cada página. */
+:root{--claro:#f4f0e8;--claro2:rgba(244,240,232,.82)}
+/* 1. Movimento só no tangram */
+.reveal,.reveal .section-header,.reveal .icp-list,.reveal .qa-wrap,.reveal .deepen{opacity:1!important;transform:none!important;transition:none!important}
+/* 2. Fundo liso */
+body,.section,section,nav,#contato,.contato-top,.contato-body,.contato-footer{background-image:none!important}
+#posicionamento::after,#posicionamento::before,.section::before,.section::after,#contato::before,#contato::after,nav::before,nav::after,body::before,body::after,main::before,main::after{display:none!important}
+/* 3. Um azul só. Sobre petróleo, texto em marfim */
+.hero-sub,.section.dark .section-desc,.section.dark .icp-item p,.pubs-label,.contato-desc,.contato-key,.contato-val,.contato-val a,.footer-copy,.footer-copy .r,.footer-back{color:var(--claro2)!important}
+.section.dark .icp-item p{opacity:1;font-size:1rem}
+.contato-val a,.contato-val{color:var(--claro)!important}
+.nav-links a{color:var(--claro2)!important}.nav-links a:hover{color:#fff!important}.nav-mobile a,.nav-mobile a:last-child{color:var(--claro)!important}
+/* 4. Hierarquia */
+.section-title{font-size:clamp(2.1rem,4vw,3rem)!important;line-height:1.1!important;margin:0}
+.section-header{display:block!important;margin-bottom:0}
+.icp-item h3{font-size:1.45rem!important;margin-bottom:.6rem}
+.frentes{margin-top:2.25rem!important}.frente{padding:2.5rem 0 2.6rem!important}
+.frente-body .frente-link{margin-right:1.75rem}.frente-links{grid-column:1/-1;display:flex;flex-wrap:wrap;gap:.35rem 0}
+.contato-title{font-size:clamp(2.1rem,4vw,3rem)!important}
+.pubs-list a{color:inherit;text-decoration:none;border-bottom:1px solid transparent}.pubs-list a:hover,.pubs-list a:focus-visible{border-bottom-color:var(--brass)}
+/* 5. Quem assina, na mesma ordem do folder */
+.qa-dados{margin:1.35rem 0 1.6rem;border-top:1px solid var(--line)}
+.qa-dados div{display:grid;grid-template-columns:7.5rem minmax(0,1fr);gap:1rem;padding:.85rem 0;border-bottom:1px solid var(--line)}
+.qa-dados dt{font-weight:600;color:var(--navy)}.qa-dados dd{margin:0;color:var(--body);line-height:1.6}
+@media(max-width:600px){.qa-dados div{grid-template-columns:1fr;gap:.15rem}}
+/* 6. Aviso no contato */
+.contato-aviso{max-width:62ch;margin-top:1.1rem;padding-top:1.1rem;border-top:1px solid rgba(169,120,78,.55);font-size:.9rem;line-height:1.6;color:var(--claro2)}
+.contato-footer-in{flex-wrap:wrap;gap:.5rem 1.5rem}
+main .bio-block{margin-bottom:2.5rem}
+main p a:not([class]){color:#2e6f82}
+/* Primeira tela: o tangram monta o símbolo sobre o nome */
+.hero-c{min-height:calc(100vh - 56px);min-height:calc(100svh - 56px);display:flex;flex-direction:column;align-items:center;justify-content:center;padding:1rem 1.5rem 3rem;text-align:center;--w:min(68vh,470px)}
+#posicionamento .hero-c .tangram-wrap{width:var(--w)!important;max-width:none}
+.tangram .stage{animation-name:stage-ciclo}
+@keyframes stage-ciclo{0%,30%{transform:translateY(0) scale(1)}46%,70%{transform:translateY(1.8px) scale(.56)}86%,100%{transform:translateY(0) scale(1)}}
+.hero-nome{--h:calc(var(--w)*.209);width:calc(var(--h)*3.368);margin-top:calc(var(--w)*-.035);color:#f5f8fb}
+.hero-nome .hn{font-family:var(--display);font-size:var(--h);line-height:.8;letter-spacing:.045em;margin-right:-.045em;white-space:nowrap}
+.hero-nome .hd{display:flex;justify-content:space-between;font-family:var(--display);font-size:calc(var(--h)*.19);line-height:1;color:var(--cyan);margin-top:calc(var(--h)*.2)}
+.hero-linha{font-size:clamp(1.15rem,2vw,1.55rem);line-height:1.35;color:var(--claro);margin-top:2.6rem;letter-spacing:0}
+.so-leitor{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+@media(max-width:600px){.hero-c{--w:min(84vw,48vh)}}
+@media(prefers-reduced-motion:reduce){.tangram{visibility:hidden}}
+.hero-nome{font-weight:400}
+#quem-assina .section-in{padding-top:0}
+/* Textura do folder: só no contato, no lado sem texto */
+#contato .contato-top{position:relative;overflow:hidden}
+#contato .contato-top>*{position:relative;z-index:1}
+#contato .contato-top::after{display:block!important;content:""!important;position:absolute;z-index:0;top:0;right:0;bottom:0;left:auto;width:min(46vw,720px);height:auto;background:url(/img/textura-contato.svg) right center/cover no-repeat!important;opacity:1;pointer-events:none}
+#contato{padding-top:0!important}#contato .contato-top{padding-top:5rem!important}
+@media(max-width:800px){#contato{min-height:0!important}#contato .contato-top{padding-top:8.5rem!important}#contato .contato-top::after{width:100%;bottom:auto;height:6.25rem;background-position:right 30%!important}}
+/* Atuação em uma linha por público */
+.linhas{margin-top:2.25rem;border-bottom:1px solid var(--line)}
+.linha{display:grid;grid-template-columns:minmax(0,4fr) minmax(0,7fr) 1.5rem;gap:1.5rem;align-items:baseline;padding:1.55rem 0;border-top:1px solid var(--line);text-decoration:none;color:var(--body)}
+.linha-n{font-family:var(--serif);font-size:1.7rem;line-height:1.2;color:var(--ink)}.linha-t{font-size:1.02rem;line-height:1.55}.linha-s{color:var(--brass);text-align:right}
+.linha:hover .linha-n,.linha:focus-visible .linha-n{text-decoration:underline;text-decoration-color:var(--brass);text-decoration-thickness:1px;text-underline-offset:.2em}
+@media(max-width:700px){.linha{grid-template-columns:minmax(0,1fr) 1.2rem;gap:.3rem 1rem;padding:1.15rem 0}.linha-t{grid-column:1;grid-row:2}.linha-s{grid-column:2;grid-row:1}.linha-n{font-size:1.45rem}}
+.qa-dados a{color:inherit;text-decoration-color:var(--brass);text-underline-offset:.2em}
+/* 7. Títulos em petróleo e respiro */
+:root{--ink:#0b2230}
+#atuacao .section-in{padding-top:5rem}
+.qa-wrap{max-width:none!important;margin-left:0!important;margin-right:0!important}
+.contato-top-in{padding-bottom:2rem!important}
+@media(max-width:900px){#atuacao .section-in{padding-top:3.25rem}}
