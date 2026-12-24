@@ -124,7 +124,7 @@ html:has(#posicionamento) #contato{padding-bottom:calc(100lvh - 100svh)}
 html:has(.art){scroll-padding-top:var(--nav);scroll-snap-type:y mandatory}
 html:has(.art) main{max-width:none;margin:0;padding:0}
 html:has(.art) section,html:has(.art) #contato{scroll-margin-top:0!important;scroll-snap-align:start}
-.art{position:relative;margin-top:var(--nav);min-height:var(--tela);box-sizing:border-box;padding:2.2rem clamp(1.25rem,3vw,2.5rem);display:flex;flex-direction:column;justify-content:center;max-width:1360px;margin-inline:auto}
+.art{position:relative;min-height:var(--tela);box-sizing:border-box;padding:2.2rem clamp(1.25rem,3vw,2.5rem);display:flex;flex-direction:column;justify-content:center;max-width:1360px;margin-inline:auto}
 .art-titulo{font-family:'Newsreader',Georgia,serif;font-weight:400;font-size:2.2rem;line-height:1.1;margin:0 0 1.4rem;color:#0B2230}
 .art>input{position:absolute;opacity:0;pointer-events:none}
 .art-temas{display:none}
