@@ -93,3 +93,24 @@ html:has(#posicionamento) #atuacao,html:has(#posicionamento) #quem-assina{paddin
 #quem-assina .qa-wrap{margin-top:1.25rem!important}#quem-assina .qa-portrait{max-width:230px!important}#quem-assina .qa-dados div{padding:.6rem 0}#quem-assina .qa-dados{margin:.8rem 0 1rem}
 #contato .contato-top{padding-top:2rem;padding-bottom:1.5rem}#contato .lockup-stk{--h:40px!important}
 }
+/* Celular: o conteúdo cabe na altura visível mesmo com a barra do navegador aberta */
+@media(max-width:600px){
+html:has(#posicionamento) #atuacao,html:has(#posicionamento) #quem-assina{padding-top:1rem;padding-bottom:calc(1rem + 100lvh - 100svh)}
+html:has(#posicionamento) #contato{padding-bottom:calc(100lvh - 100svh)}
+#atuacao .section-header,#quem-assina .section-header{margin-bottom:.9rem;padding-bottom:.7rem}
+#quem-assina .section-title{font-size:1.7rem}
+#quem-assina .qa-wrap{grid-template-columns:72px minmax(0,1fr);margin-top:.2rem!important}
+#quem-assina .qa-portrait{width:72px!important;max-width:72px!important}
+#quem-assina .qa-dados{margin:.7rem 0}#quem-assina .qa-dados div{padding:.4rem 0}
+#quem-assina .qa-dados dt,#quem-assina .qa-dados dd{font-size:.84rem;line-height:1.38}
+#atuacao .section-in{padding-top:0;padding-bottom:0}#atuacao .section-title{margin-top:0;font-size:1.8rem}
+#contato .contato-top{padding-top:5.4rem!important;padding-bottom:0!important}#contato .contato-top-in{padding-top:0;padding-bottom:1rem}
+#contato .contato-aviso{font-size:.82rem;line-height:1.5;margin-top:.8rem;padding-top:.8rem;margin-bottom:0}
+#contato .contato-val{font-size:.8rem}#contato .contato-footer-in{gap:.3rem 1rem;justify-content:flex-start}#contato .footer-copy{width:100%}
+#contato .contato-top::after{height:4.5rem!important}
+#contato .contato-desc{margin-bottom:.8rem;padding-bottom:.8rem}
+#contato .contato-body-in,#contato .contato-table{padding-top:.4rem;padding-bottom:.4rem}
+#contato .contato-footer{padding-top:.8rem;padding-bottom:.8rem}
+}
+/* Telas muito baixas ou celular deitado: rolagem livre, para nada ficar escondido */
+@media(max-height:560px){html:has(#posicionamento){scroll-snap-type:none}}
