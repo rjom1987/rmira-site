@@ -44,10 +44,12 @@ section{position:relative;min-height:var(--tela);width:100%;overflow:hidden;back
 .areas{position:relative}
 .areas>input{position:absolute;opacity:0;pointer-events:none}
 .ar-aba{font-size:1rem}
-.ar-aba label{display:block;cursor:pointer;position:relative;user-select:none}
+.ar-aba label,.ar-aba>a{display:block;cursor:pointer;position:relative;user-select:none;text-decoration:none;color:inherit}
+.areas>input:disabled+.ar-aba label{cursor:default}
+.ar-aba>a:hover .ar-n{text-decoration:underline}
 .ar-n{display:block;font-family:var(--serif);color:var(--ti)}
 .ar-t{display:block;font-family:var(--sans)}
-.areas>input:focus-visible+.ar-aba label{outline:3px solid var(--k);outline-offset:3px}
+.areas>input:focus-visible+.ar-aba label,.areas>input:focus-visible+.ar-aba>a{outline:3px solid var(--k);outline-offset:3px}
 .ar-painel{display:none}
 .ar-painel p{font-size:.9rem;line-height:1.55}
 .ar-abre p:first-child{font-family:var(--serif);font-size:1.16rem;line-height:1.45;color:var(--ti)}
@@ -59,7 +61,7 @@ section{position:relative;min-height:var(--tela);width:100%;overflow:hidden;back
 @media(min-width:769px){
 .areas:has(>input:checked){display:grid!important;grid-template-columns:minmax(230px,3fr) minmax(0,9fr)!important;grid-template-rows:repeat(4,auto) 1fr!important;gap:0 3.5rem!important;height:auto!important;width:auto!important;margin-left:0!important;transform:none!important}
 .areas:has(>input:checked) .ar-aba{grid-column:1!important;grid-row:auto!important;border-top:1px solid var(--fio);margin:0!important;background:none!important;clip-path:none!important;transform:none!important;width:auto!important;height:auto!important}
-.areas:has(>input:checked) .ar-aba label{display:block!important;padding:1rem 1rem 1.05rem 0!important;height:auto!important;min-height:0!important;background:none!important}
+.areas:has(>input:checked) .ar-aba label,.areas:has(>input:checked) .ar-aba>a{display:block!important;padding:1rem 1rem 1.05rem 0!important;height:auto!important;min-height:0!important;background:none!important}
 .areas:has(>input:checked) .ar-n{font-size:1.4rem!important;line-height:1.2!important;opacity:.62;letter-spacing:0!important;color:var(--ti)!important;position:static!important}
 .areas:has(>input:checked) .ar-t{font-size:.82rem!important;line-height:1.4!important;margin-top:.3rem!important;position:static!important;max-width:none!important;color:var(--tx)!important;padding:0!important}
 .areas>input:checked+.ar-aba .ar-n{opacity:1!important}
@@ -90,7 +92,7 @@ nav ul{display:none}
 nav .ham{display:block}
 .sec-t{font-size:1.9rem}
 .areas{display:block!important;height:auto!important}
-.ar-aba label{padding:1rem 0}
+.ar-aba label,.ar-aba>a{padding:1rem 0}
 .ar-n{font-size:1.4rem;line-height:1.2}
 .ar-t{font-size:.92rem;line-height:1.45;margin-top:.2rem}
 .areas>input:checked+.ar-aba+.ar-painel{display:block;padding:0 0 1rem}
@@ -133,10 +135,10 @@ html:root #atuacao:not(:has(:checked)) .in{padding-right:0}
 html:root #atuacao:not(:has(:checked)) .areas{margin-top:40px}
 html:root #atuacao:not(:has(:checked)) .ar-aba{height:132px;margin-bottom:18px}
 html:root #atuacao:not(:has(:checked)) label{height:100%;display:grid;grid-template-columns:500px 1fr;align-items:center;padding:0 40px;transition:transform .2s var(--eo)}
-html:root #atuacao:not(:has(:checked)) .ar-aba:nth-child(2) label{background:#0B2230}
-html:root #atuacao:not(:has(:checked)) .ar-aba:nth-child(5) label{margin-left:150px;background:#1B4759}
-html:root #atuacao:not(:has(:checked)) .ar-aba:nth-child(8) label{margin-left:70px;background:#0B2230}
-html:root #atuacao:not(:has(:checked)) .ar-aba:nth-child(11) label{margin-left:230px;background:#2E6F82}
+html:root #atuacao:not(:has(:checked)) .ar-aba:nth-child(2) label,html:root #atuacao:not(:has(:checked)) .ar-aba:nth-child(2)>a{background:#0B2230}
+html:root #atuacao:not(:has(:checked)) .ar-aba:nth-child(5) label,html:root #atuacao:not(:has(:checked)) .ar-aba:nth-child(5)>a{margin-left:150px;background:#1B4759}
+html:root #atuacao:not(:has(:checked)) .ar-aba:nth-child(8) label,html:root #atuacao:not(:has(:checked)) .ar-aba:nth-child(8)>a{margin-left:70px;background:#0B2230}
+html:root #atuacao:not(:has(:checked)) .ar-aba:nth-child(11) label,html:root #atuacao:not(:has(:checked)) .ar-aba:nth-child(11)>a{margin-left:230px;background:#2E6F82}
 html:root #atuacao:not(:has(:checked)) .ar-n{font-size:2.1rem;color:#fff}
 html:root #atuacao:not(:has(:checked)) .ar-t{font-size:1.08rem;color:#fff}
 }
@@ -185,10 +187,10 @@ html:root #atuacao:not(:has(:checked)) .in{padding-right:0;padding-top:26px}
 html:root #atuacao:not(:has(:checked)) .areas{margin-top:20px}
 html:root #atuacao:not(:has(:checked)) .ar-aba{height:146px;margin-bottom:12px}
 html:root #atuacao:not(:has(:checked)) label{height:100%;display:flex;flex-direction:column;justify-content:center;padding:0 20px}
-html:root #atuacao:not(:has(:checked)) .ar-aba:nth-child(2) label{background:#0B2230}
-html:root #atuacao:not(:has(:checked)) .ar-aba:nth-child(5) label{margin-left:36px;background:#1B4759}
-html:root #atuacao:not(:has(:checked)) .ar-aba:nth-child(8) label{margin-left:16px;background:#0B2230}
-html:root #atuacao:not(:has(:checked)) .ar-aba:nth-child(11) label{margin-left:52px;background:#2E6F82}
+html:root #atuacao:not(:has(:checked)) .ar-aba:nth-child(2) label,html:root #atuacao:not(:has(:checked)) .ar-aba:nth-child(2)>a{background:#0B2230}
+html:root #atuacao:not(:has(:checked)) .ar-aba:nth-child(5) label,html:root #atuacao:not(:has(:checked)) .ar-aba:nth-child(5)>a{margin-left:36px;background:#1B4759}
+html:root #atuacao:not(:has(:checked)) .ar-aba:nth-child(8) label,html:root #atuacao:not(:has(:checked)) .ar-aba:nth-child(8)>a{margin-left:16px;background:#0B2230}
+html:root #atuacao:not(:has(:checked)) .ar-aba:nth-child(11) label,html:root #atuacao:not(:has(:checked)) .ar-aba:nth-child(11)>a{margin-left:52px;background:#2E6F82}
 html:root #atuacao:not(:has(:checked)) .ar-n{font-size:1.35rem;color:#fff}
 html:root #atuacao:not(:has(:checked)) .ar-t{font-size:1rem;color:#fff}
 .si #informativo .in{padding-top:28px;padding-bottom:20px}
@@ -297,16 +299,16 @@ html:root .si #atuacao:not(:has(:checked)) .areas{flex:1;min-height:0;display:gr
 html:root .si #atuacao:not(:has(:checked)) .ar-aba{height:auto;margin:0}
 html:root .si #atuacao:not(:has(:checked)) label{grid-template-columns:minmax(max-content,38%) 1fr;column-gap:2rem;padding:0 2.8vw}
 html:root .si #atuacao:not(:has(:checked)) .ar-n{font-size:clamp(1.35rem,2.35vw,2.1rem)}
-html:root .si #atuacao:not(:has(:checked)) .ar-aba:nth-child(5) label{margin-left:10.4vw}
-html:root .si #atuacao:not(:has(:checked)) .ar-aba:nth-child(8) label{margin-left:4.9vw}
-html:root .si #atuacao:not(:has(:checked)) .ar-aba:nth-child(11) label{margin-left:16vw}
+html:root .si #atuacao:not(:has(:checked)) .ar-aba:nth-child(5) label,html:root .si #atuacao:not(:has(:checked)) .ar-aba:nth-child(5)>a{margin-left:10.4vw}
+html:root .si #atuacao:not(:has(:checked)) .ar-aba:nth-child(8) label,html:root .si #atuacao:not(:has(:checked)) .ar-aba:nth-child(8)>a{margin-left:4.9vw}
+html:root .si #atuacao:not(:has(:checked)) .ar-aba:nth-child(11) label,html:root .si #atuacao:not(:has(:checked)) .ar-aba:nth-child(11)>a{margin-left:16vw}
 .si #atuacao:has(:checked) .in{padding:clamp(18px,7vh,64px) var(--pad) 20px}
 .si #atuacao .areas:has(:checked){margin-top:clamp(12px,3.6vh,40px)}
 .si .ar-painel p{font-size:clamp(.8rem,1.72vh,1rem);line-height:1.5}
 .si .ar-abre p:first-child{font-size:clamp(.98rem,2.1vh,1.2rem);line-height:1.42}
 .si .ar-abre p+p{margin-top:.5rem}
 .si .ar-itens,.si .ar3 .ar-itens{margin-top:clamp(.6rem,2.2vh,1.5rem);gap:clamp(.5rem,1.8vh,1.4rem) 2rem}
-.si .areas:has(>input:checked) .ar-aba label{padding:clamp(.45rem,1.5vh,1rem) .6rem clamp(.5rem,1.6vh,1.05rem) 0!important}
+.si .areas:has(>input:checked) .ar-aba label,.si .areas:has(>input:checked) .ar-aba>a{padding:clamp(.45rem,1.5vh,1rem) .6rem clamp(.5rem,1.6vh,1.05rem) 0!important}
 html:root .si #informativo .in{padding:clamp(18px,5.8vh,52px) var(--pad) 16px}
 html:root .si .bc-sub{margin-top:clamp(6px,1.5vh,14px)}
 .qd{margin-top:clamp(10px,2.4vh,22px)}
@@ -339,7 +341,7 @@ html:root .si #atuacao:not(:has(:checked)) label{padding:0 14px 0 20px}
 .si #atuacao:has(:checked) .areas{margin:10px 20px 0 0;flex:1;min-height:0}
 .si #atuacao .areas:has(:checked) .ar-t{display:none}
 .si #atuacao .areas:has(:checked) .ar-aba{border-top:1px solid var(--fio)}
-.si #atuacao .areas:has(:checked) .ar-aba label{min-height:44px;padding:0!important;display:flex;align-items:center}
+.si #atuacao .areas:has(:checked) .ar-aba label,.si #atuacao .areas:has(:checked) .ar-aba>a{min-height:44px;padding:0!important;display:flex;align-items:center}
 .si .ar-itens>div{padding:.3rem 0!important}
 .si .ar-painel p{font-size:.88rem;line-height:1.4}
 .si .ar-painel{padding-bottom:.6rem!important}
@@ -372,7 +374,7 @@ html:root .si #quem-assina .qa-role{margin-top:.3rem;font-size:.95rem}
 .si .pe a{padding:.3rem 0}
 }
 @media(max-width:768px) and (max-height:770px){
-.si #atuacao .areas:has(:checked) .ar-aba label{min-height:36px}
+.si #atuacao .areas:has(:checked) .ar-aba label,.si #atuacao .areas:has(:checked) .ar-aba>a{min-height:36px}
 .si #atuacao .areas:has(:checked) .ar-n{font-size:1.1rem!important}
 .si .ar-painel p{font-size:.79rem;line-height:1.33}
 .si .ar-painel h4{font-size:.83rem}
@@ -425,7 +427,7 @@ nav ul.aberto{display:block;position:absolute;left:0;right:0;top:var(--nav);back
 nav ul.aberto a{display:block;padding:12px 0;font-size:1.05rem}
 }
 @media(max-width:768px) and (max-height:655px){
-.si #atuacao .areas:has(:checked) .ar-aba label{min-height:32px}
+.si #atuacao .areas:has(:checked) .ar-aba label,.si #atuacao .areas:has(:checked) .ar-aba>a{min-height:32px}
 .si .ar-painel p{font-size:.78rem;line-height:1.27}
 .si .ar-itens>div{padding:.09rem 0!important}
 .si .ar-painel h4{font-size:.8rem;line-height:1.25}
@@ -603,7 +605,7 @@ html:not(.home) nav .marca{opacity:1}
 .lei [id]{scroll-margin-top:calc(var(--nav) + 24px)}
 /* telas muito pequenas (320 px) */
 @media(max-width:340px),(max-width:768px) and (max-height:580px){
-.si .ar-painel p{font-size:.715rem;line-height:1.28}.si .ar-painel h4{font-size:.76rem}.si #atuacao .areas:has(:checked) .ar-aba label{min-height:30px}.si #atuacao .areas:has(:checked) .ar-n{font-size:1rem!important}.si #atuacao:has(:checked) .sec-t{font-size:1.2rem!important}
+.si .ar-painel p{font-size:.715rem;line-height:1.28}.si .ar-painel h4{font-size:.76rem}.si #atuacao .areas:has(:checked) .ar-aba label,.si #atuacao .areas:has(:checked) .ar-aba>a{min-height:30px}.si #atuacao .areas:has(:checked) .ar-n{font-size:1rem!important}.si #atuacao:has(:checked) .sec-t{font-size:1.2rem!important}
 .si .qa-dados dt,.si .qa-dados dd{font-size:.79rem!important;line-height:1.32!important}html:root .si #quem-assina .qa-name{font-size:2rem!important}html:root .si #quem-assina .in{padding-bottom:calc(6px + var(--ped))!important}
 .si .art{padding-top:8px}.si .art-titulo{font-size:1.4rem}.si .art-temas{margin-top:4px}.si .art-col a{font-size:.8rem;line-height:1.2}.si .art-col .art-meta{font-size:.72rem;line-height:1.2;margin-top:0}.si .art-col li{padding-top:3px;padding-bottom:3px}}
 @media(min-width:769px) and (max-height:720px){.qd a{padding-top:7.5px;padding-bottom:7.5px}}
